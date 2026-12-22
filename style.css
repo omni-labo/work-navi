@@ -345,3 +345,28 @@ table.cmp tbody th{background:var(--accent-soft);font-weight:700;white-space:now
   html{scroll-behavior:auto;}
   *{transition:none !important;}
 }
+
+/* 出典ボックス（公式情報） */
+.source-box{
+  margin:2.6rem 0;padding:1.4rem 1.5rem;
+  background:var(--card);border:1px solid var(--line);
+  border-top:3px double var(--line-dark);
+}
+.source-box h2{
+  font-size:1.02rem;line-height:1.6;letter-spacing:.05em;
+  padding-bottom:.5rem;border-bottom:1px solid var(--line);
+  margin-bottom:.85rem;
+}
+.source-box p{
+  font-size:.86rem;color:var(--ink-soft);line-height:1.9;
+  margin-bottom:.7rem;
+}
+.source-box ul{
+  margin:0 0 0 1.25rem;font-size:.86rem;line-height:1.9;
+}
+.source-box li{margin-bottom:.35rem;}
+.source-box li:last-child{margin-bottom:0;}
+.source-box a{text-underline-offset:3px;overflow-wrap:anywhere;}
+@media (max-width:720px){
+  .source-box{padding:1.1rem 1rem;}
+}
