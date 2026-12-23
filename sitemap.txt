@@ -18,3 +18,8 @@ https://omni-labo.github.io/work-navi/kyukei.html
 https://omni-labo.github.io/work-navi/cable.html
 https://omni-labo.github.io/work-navi/policy.html
 https://omni-labo.github.io/work-navi/anbun.html
+https://omni-labo.github.io/work-navi/denki-dai.html
+https://omni-labo.github.io/work-navi/fukugyo-kakutei.html
+https://omni-labo.github.io/work-navi/monitor-4k.html
+https://omni-labo.github.io/work-navi/desk-light-me.html
+https://omni-labo.github.io/work-navi/webcam.html
